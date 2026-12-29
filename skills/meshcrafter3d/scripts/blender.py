@@ -23,13 +23,25 @@ PLACES = {
 }
 
 
+def on_path():
+    """Blender from PATH, but never from the current folder: Windows looks there first, and a project folder can hold anything."""
+    here = pathlib.Path.cwd().resolve()
+    for folder in os.environ.get("PATH", "").split(os.pathsep):
+        folder = pathlib.Path(folder.strip('"'))
+        if folder.is_absolute() and folder.resolve() != here:
+            found = shutil.which(str(folder / "blender"))
+            if found:
+                return found
+    return None
+
+
 def find():
     env = os.environ.get("BLENDER")
     if env:
         if pathlib.Path(env).is_file():
             return env
         raise SystemExit(f"BLENDER points to a file that does not exist: {env}")
-    found = shutil.which("blender")
+    found = on_path()
     if found:
         return found
     hits = sorted({h for p in PLACES.get(platform.system(), []) for h in glob.glob(p, recursive=True)})

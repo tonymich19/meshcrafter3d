@@ -140,6 +140,7 @@ The skill is in [skills/meshcrafter3d](skills/meshcrafter3d/SKILL.md). To test t
 ```
 python tests/test_scripts.py     measure, compare, check and export, on a goblet with a known shape
 python tests/test_shapes.py      every shape builder and material
+python tests/test_find.py        the search for Blender ignores programs in the project folder
 ```
 
 ## License
