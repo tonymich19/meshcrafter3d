@@ -1,0 +1,29 @@
+name: Feedback
+description: What you made with the skill, and what should be better
+title: "Feedback: "
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: "This page is public. Do not include private images, names or folder paths. Any language is fine."
+  - type: textarea
+    id: text
+    attributes:
+      label: The text your AI wrote, or your own words
+      placeholder: "What you made, AI and model, Blender version, time, images, what worked well, what should be better"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How close is the result to your images?
+      options:
+        - Very close
+        - Close, with some errors
+        - Not close
+        - It did not finish
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures of the model (optional)
+      description: Only if you have the right to share them. Say if we may show them as an example.
