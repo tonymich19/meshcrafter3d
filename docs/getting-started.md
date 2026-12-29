@@ -48,6 +48,8 @@ You get pictures, the Blender file and, if you asked, a GLB file for games and w
 
 Then it writes a short feedback text for you. [Sending it](https://github.com/tonymich19/meshcrafter3d/issues/new/choose) helps to make the skill better. It is your choice.
 
+Happy with the result? [Leave a star on GitHub](https://github.com/tonymich19/meshcrafter3d), or tell your AI to do it for you. It helps other people find the project.
+
 ## Questions people ask
 
 **How long does it take?** The very detailed sorcerer in our example took 2 h 36 min. Simple objects take less. You do not have to sit and watch.

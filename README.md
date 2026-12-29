@@ -133,6 +133,12 @@ Plans, not features yet: map assets (rocks, trees, buildings), complete scenes w
 
 Made something? Did something go wrong? **[Send feedback](https://github.com/tonymich19/meshcrafter3d/issues/new/choose).** At the end of each model the AI writes the text for you. You read it, and you send it if you want: nothing is ever sent by itself. The page is public, so leave out private images and data.
 
+**Like it? [Leave a star](https://github.com/tonymich19/meshcrafter3d)** at the top right of this page. It helps other people find the project. Your AI can do it for you too, if you ask:
+
+```text
+Star the meshcrafter3d project on GitHub for me.
+```
+
 ## For developers
 
 The skill is in [skills/meshcrafter3d](skills/meshcrafter3d/SKILL.md). To test the tools:
