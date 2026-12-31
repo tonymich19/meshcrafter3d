@@ -21,6 +21,8 @@ It works for any style. Painted fantasy stays painted fantasy, anime stays anime
 
 The model is yours.
 
+**Want your character to move?** [Anima Studio](https://github.com/tonymich19/anima-studio) animates it, once it has bones.
+
 ## Example: the sorcerer
 
 Made with this method before it was packaged as a skill. Three reference sheets went in: body, head and staff. Reference above, 3D model below.
